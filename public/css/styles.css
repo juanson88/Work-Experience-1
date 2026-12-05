@@ -808,7 +808,7 @@ img {
   }
 
   .hero-media {
-    width: 80%;
+    width: 90%;
   }
 
   .feature-row {
@@ -841,7 +841,7 @@ img {
   }
 
   .site-header--home .nav-links a {
-    padding: 0 8px;
+    padding: 0 8px 8px;
   }
 
   .site-header--home .nav-links .btn {
